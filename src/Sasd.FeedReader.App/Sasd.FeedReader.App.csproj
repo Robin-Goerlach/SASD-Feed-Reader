@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Sasd.FeedReader.Application\Sasd.FeedReader.Application.csproj" />
+    <ProjectReference Include="..\Sasd.FeedReader.Domain\Sasd.FeedReader.Domain.csproj" />
+    <ProjectReference Include="..\Sasd.FeedReader.Infrastructure\Sasd.FeedReader.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+</Project>
